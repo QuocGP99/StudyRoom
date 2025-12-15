@@ -1,0 +1,20 @@
+<div class="tab-pane fade h-100" id="pomodoro-tab">
+  <div class="pomodoro-box">
+    <h3>FOCUS TIMER</h3>
+    <div class="timer-display" id="timer">25:00</div>
+    <div class="timer-controls mt-4">
+      <button
+        class="btn btn-light text-danger"
+        onclick="sendTimerAction('start')"
+      >
+        START
+      </button>
+      <button class="btn btn-outline-light" onclick="sendTimerAction('pause')">
+        STOP
+      </button>
+      <button class="btn btn-outline-light" onclick="sendTimerAction('reset')">
+        RESET
+      </button>
+    </div>
+  </div>
+</div>
